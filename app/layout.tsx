@@ -3,7 +3,7 @@ import { ClerkProvider } from "@clerk/nextjs";
 import "./globals.css";
 
 const siteDescription =
-  "Skincare, haircare, makeup and body care in Kenya — shop online or visit our Nairobi boutique.";
+  "Skincare, haircare, makeup and body care in Kenya — shop online or visit our Nakuru boutique.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://darimcosmetics.co.ke"),

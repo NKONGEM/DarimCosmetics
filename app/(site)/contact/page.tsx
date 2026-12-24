@@ -24,7 +24,7 @@ const faqs = [
   },
   {
     q: "What are your delivery options?",
-    a: "We offer same-day delivery within Nairobi for orders placed before 3:00 PM (Monday to Saturday), next-day delivery for later orders, and courier delivery to the rest of Kenya within 2–4 business days.",
+    a: "We offer same-day delivery within Nakuru for orders placed before 3:00 PM (Monday to Saturday), next-day delivery for later orders, and courier delivery to the rest of Kenya within 2–4 business days.",
   },
   {
     q: "Can I return or exchange a product?",
@@ -44,7 +44,7 @@ export default async function ContactPage() {
       <section className="px-6 py-16 text-center bg-brand-cream">
         <h1 className="text-3xl mb-3">{page?.title ?? "Visit Us or Get in Touch"}</h1>
         <p className="text-brand-black/60 max-w-lg mx-auto">
-          Order on WhatsApp for delivery across Kenya, or come see us in person at our Nairobi boutique.
+          Order on WhatsApp for delivery across Kenya, or come see us in person at our Nakuru boutique.
         </p>
       </section>
 
