@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { getSettings } from "@/lib/data";
+import { LEGAL_LINKS } from "@/components/LegalPage";
 
 export default async function Footer() {
   const settings = await getSettings();
@@ -38,6 +39,13 @@ export default async function Footer() {
       </div>
       <div className="max-w-6xl mx-auto border-t border-ink-100 pt-6 flex flex-wrap justify-between gap-2 text-xs text-ink-300">
         <span>© {new Date().getFullYear()} {settings.business_name}. All rights reserved.</span>
+        <nav className="flex flex-wrap gap-4">
+          {LEGAL_LINKS.map((l) => (
+            <Link key={l.href} href={l.href} className="hover:text-gold-600 transition-colors">
+              {l.label}
+            </Link>
+          ))}
+        </nav>
       </div>
     </footer>
   );

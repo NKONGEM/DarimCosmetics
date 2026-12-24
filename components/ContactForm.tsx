@@ -2,6 +2,7 @@
 
 import { useActionState } from "react";
 import { useFormStatus } from "react-dom";
+import Link from "next/link";
 import { submitContactForm } from "@/app/(site)/contact/actions";
 
 const initialState = { ok: false, error: "" };
@@ -52,6 +53,11 @@ export default function ContactForm() {
         <p role="alert" className="text-sm text-red-600">{state.error}</p>
       )}
       <SubmitButton />
+      <p className="text-xs text-ink-500">
+        By sending this form you agree to our{" "}
+        <Link href="/terms-of-use" className="underline">Terms of Use</Link> and{" "}
+        <Link href="/privacy-policy" className="underline">Privacy Policy</Link>.
+      </p>
     </form>
   );
 }
