@@ -15,7 +15,7 @@ export default async function HomePage() {
         </h1>
         <p className="text-ink-500 text-lg leading-relaxed max-w-xl mx-auto mb-8">
           {settings.business_name} brings you trusted skincare, haircare, makeup and body care — shop
-          online with delivery across Kenya, or step into our Nairobi boutique for a hands-on
+          online with delivery across Kenya, or step into our Nakuru boutique for a hands-on
           consultation.
         </p>
         <div className="flex flex-wrap justify-center gap-3">
@@ -62,7 +62,7 @@ export default async function HomePage() {
             Not sure where to start?
           </h2>
           <p className="text-ink-500 leading-relaxed mb-7">
-            Our in-house beauty advisors offer free consultations — online or in person at our Nairobi
+            Our in-house beauty advisors offer free consultations — online or in person at our Nakuru
             boutique — to help you build a routine that actually works for your skin, hair and budget.
           </p>
           <Link
@@ -93,7 +93,7 @@ export default async function HomePage() {
         </h2>
         <p className="text-ink-500 max-w-lg mx-auto mb-8 leading-relaxed">
           Order on WhatsApp for delivery anywhere in Kenya, or come see, touch and test products in
-          person at our Nairobi store — our team is happy to help either way.
+          person at our Nakuru store — our team is happy to help either way.
         </p>
         <div className="flex flex-wrap justify-center gap-3">
           <Link

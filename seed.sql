@@ -7,11 +7,11 @@ UPDATE settings SET
   phone              = '0700 000 000',            -- PLACEHOLDER
   whatsapp_number    = '254700000000',              -- PLACEHOLDER
   email              = 'hello@darimcosmetics.co.ke', -- PLACEHOLDER
-  address             = '[Your shop address], Nairobi, Kenya', -- PLACEHOLDER
+  address             = 'Nakuru, Kenya', -- PLACEHOLDER
   hours              = 'Mon–Sat 9:00 AM – 7:00 PM, Sun 11:00 AM – 4:00 PM', -- PLACEHOLDER
   map_url            = 'https://maps.google.com',   -- PLACEHOLDER
   instagram_url      = 'https://instagram.com/darimluxe', -- PLACEHOLDER
-  announcement_text  = 'Order via WhatsApp for same-day Nairobi delivery'
+  announcement_text  = 'Order via WhatsApp for same-day Nakuru delivery'
 WHERE id = 1;
 
 INSERT OR IGNORE INTO categories (id, name, description, sort_order) VALUES
