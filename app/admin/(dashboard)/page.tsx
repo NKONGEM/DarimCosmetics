@@ -23,6 +23,16 @@ export default async function AdminDashboardPage() {
       <h1 className="text-2xl font-serif mb-1">Welcome back</h1>
       <p className="text-brand-black/60 mb-8 text-sm">Here's what's happening on your website.</p>
 
+      <Link
+        href="/admin/setup"
+        className="block bg-brand-black text-white rounded p-6 mb-8 hover:opacity-90"
+      >
+        <div className="font-serif text-lg mb-1">Load your real products &rarr;</div>
+        <div className="text-sm text-white/70">
+          Add your products, prices and photos in one click and hide the sample products.
+        </div>
+      </Link>
+
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-5 mb-10">
         {cards.map((c) => (
           <Link key={c.label} href={c.href} className="bg-white border border-brand-cream-dark rounded p-6 hover:border-brand-gold">
