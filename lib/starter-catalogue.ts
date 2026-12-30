@@ -494,3 +494,6 @@ export const SHOP_HOURS = "Mon–Sat 9:00 AM – 6:00 PM";
 
 /** Google Maps pin for the shop, from the location Nkonge shared. */
 export const SHOP_MAP_URL = "https://www.google.com/maps/search/?api=1&query=-0.2975025,36.0525398";
+
+/** Darim Luxe Cosmetics Facebook page. Used until a Facebook link is saved in /admin settings. */
+export const SHOP_FACEBOOK_URL = "https://www.facebook.com/1208570995681620";

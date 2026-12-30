@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { getPage, getSettings } from "@/lib/data";
 import ContactForm from "@/components/ContactForm";
+import { socialLinks } from "@/lib/social";
 
 export const dynamic = "force-dynamic";
 
@@ -56,6 +57,17 @@ export default async function ContactPage() {
           {settings.phone && <p className="mb-2"><strong>Phone / WhatsApp:</strong> {settings.phone}</p>}
           {settings.email && <p className="mb-2"><strong>Email:</strong> {settings.email}</p>}
           {settings.hours && <p className="mb-2"><strong>Hours:</strong> {settings.hours}</p>}
+          <p className="mb-2">
+            <strong>Follow us:</strong>{" "}
+            {socialLinks(settings).map((l, i) => (
+              <span key={l.href}>
+                {i > 0 && " · "}
+                <a href={l.href} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-brand-gold">
+                  {l.label}
+                </a>
+              </span>
+            ))}
+          </p>
           {settings.map_url && (
             <a href={settings.map_url} target="_blank" rel="noopener noreferrer" className="inline-block mt-3 bg-brand-black text-white text-xs uppercase tracking-widest font-semibold px-6 py-2.5 rounded hover:opacity-80">
               Get Directions on Google Maps
