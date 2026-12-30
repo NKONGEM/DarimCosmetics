@@ -320,15 +320,15 @@ export const STARTER_PRODUCTS: StarterProduct[] = [
   },
 ];
 
-export const ABOUT_PAGE_TEXT = `Darim Luxe Cosmetics is a family business and beauty shop in Nakuru for braids, perfumes, skincare and makeup. Our mission is simple: to bring you quality products at the right price.
+export const ABOUT_PAGE_TEXT = `We're Dorcas and Munene, a family-run cosmetics shop in Nakuru, and we opened our doors in 2025.
 
-Our braid wall is stocked with genuine Darling braids, not copies: Makeba, Abuja Long, ombre, curls and crochet styles, plus wool, beads and everything your braider needs. Mums come to us for kids' hair, and salons and barbershops buy their shampoo jerrycans, neck rolls and wool from us too.
+We started this business out of a genuine love for skincare and beauty, and a belief that good products shouldn't be complicated or overpriced. We kept seeing people struggle to find cosmetics that actually suited their skin and their budget, so we decided to create a shop where customers can find honest products, trusted brands and real advice.
 
-We love perfume. Pick a gift set or a bottled eau de parfum, or choose a scent from our oil range and we'll fill a bottle for you at KSh 30 per ml. Bring your own bottle if you like.
+As a family business, we treat every customer like a neighbour, not just a sale. Whether you're building your first skincare routine or looking for a trusted everyday product, we're here to help you find what works for you.
 
-For skin and makeup we keep the everyday favourites: aloe vera gel, serums, sunscreen, scrubs, lip glosses and oils, foundation, mascara and lash kits.
+In the shop you'll find genuine Darling braids (Makeba, Abuja Long, ombre, curls and crochet styles), perfume gift sets and oil refills at KSh 30 per ml, skincare and makeup favourites, and supplies for salons and barbershops.
 
-Ordering is easy. Tap "Order on WhatsApp" on any product and we'll confirm price, stock and delivery with you. We deliver in Nakuru and the surrounding areas, or you can visit the shop and see everything in person. We're open Monday to Saturday, 9 AM to 6 PM.`;
+To order, tap "Order on WhatsApp" on any product and we'll confirm price, stock and delivery with you. We deliver in Nakuru and the surrounding areas, or visit us Monday to Saturday, 9 AM to 6 PM.`;
 
 /** Opening hours confirmed by Nkonge (30 Dec 2026). */
 export const SHOP_HOURS = "Mon–Sat 9:00 AM – 6:00 PM";

@@ -287,7 +287,7 @@ export async function loadStarterCatalogue(): Promise<number> {
       )
       .bind(
         ABOUT_PAGE_TEXT,
-        "Darim Luxe Cosmetics is a Nakuru beauty shop for genuine Darling braids, perfumes, skincare and makeup. Order on WhatsApp."
+        "Darim Luxe Cosmetics is a family-run beauty shop in Nakuru, opened in 2025 by Dorcas and Munene. Genuine Darling braids, perfumes, skincare and makeup. Order on WhatsApp."
       ),
     db
       .prepare(`UPDATE settings SET hours=? WHERE id=1 AND (hours IS NULL OR hours='' OR hours LIKE '%Sun 11%')`)
