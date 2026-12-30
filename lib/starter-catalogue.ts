@@ -150,15 +150,15 @@ export const STARTER_PRODUCTS: StarterProduct[] = [
     image_url: P + "07-perfume-9pm.jpg", featured: 1,
   },
   {
-    id: "perfume-set-mousuf", name: "Mousuf Perfume Gift Set (2 × 50ml)", category_id: "body-fragrance", price_kes: null,
-    short_description: "Warm eau de parfum in a two-bottle gift box.",
-    description: "Mousuf eau de parfum in a two-bottle 50ml gift box. Message us for today's price.",
+    id: "perfume-set-mousuf", name: "Mousuf Perfume Gift Set (2 × 50ml)", category_id: "body-fragrance", price_kes: 450,
+    short_description: "Warm eau de parfum in a 2 × 50ml gift box. KSh 450.",
+    description: "Mousuf eau de parfum in a gift box with two 50ml bottles. KSh 450.",
     image_url: P + "07-perfume-mousuf.jpg", featured: 0,
   },
   {
-    id: "perfume-set-now-women", name: "NOW Women Perfume Gift Set (2 × 50ml)", category_id: "body-fragrance", price_kes: null,
-    short_description: "Soft, pretty eau de parfum in a two-bottle gift box.",
-    description: "NOW Women eau de parfum in a two-bottle 50ml gift box. Message us for today's price.",
+    id: "perfume-set-now-women", name: "NOW Women Perfume Gift Set (2 × 50ml)", category_id: "body-fragrance", price_kes: 450,
+    short_description: "Soft, pretty eau de parfum in a 2 × 50ml gift box. KSh 450.",
+    description: "NOW Women eau de parfum in a gift box with two 50ml bottles. KSh 450.",
     image_url: P + "07-perfume-now-women.jpg", featured: 0,
   },
   {
@@ -224,9 +224,9 @@ export const STARTER_PRODUCTS: StarterProduct[] = [
     image_url: P + "b3-turmeric-ayurvedic-soap-75g.jpg", featured: 0,
   },
   {
-    id: "turmeric-body-oil", name: "Turmeric Body Oil (200ml)", category_id: "skincare", price_kes: null,
-    short_description: "Glow-boosting turmeric body oil.",
-    description: "Turmeric body oil, 200ml. Message us for today's price.",
+    id: "turmeric-body-oil", name: "Turmeric Body Oil (200ml)", category_id: "skincare", price_kes: 250,
+    short_description: "Glow-boosting turmeric body oil. KSh 250.",
+    description: "Turmeric body oil, 200ml, for a soft, glowing look. KSh 250.",
     image_url: P + "16-turmeric-oil.jpg", featured: 0,
   },
 
