@@ -30,7 +30,7 @@ export interface StarterProduct {
 }
 
 export const STARTER_CATEGORIES: StarterCategory[] = [
-  { id: "braids-hair", name: "Braids & Hair Extensions", description: "Genuine Darling braids, curls, crochet and ponytails.", sort_order: 1 },
+  { id: "braids-hair", name: "Braids & Hair Extensions", description: "Darling and Lush braids, curls, twists, crochet and ponytails.", sort_order: 1 },
   { id: "body-fragrance", name: "Perfumes", description: "Perfume gift sets, bottled perfumes and oil refills by the ml.", sort_order: 2 },
   { id: "skincare", name: "Skincare", description: "Serums, sunscreen, scrubs, soaps and soothing gels.", sort_order: 3 },
   { id: "makeup", name: "Makeup & Lashes", description: "Lips, face, eyes and lashes.", sort_order: 4 },
@@ -46,22 +46,52 @@ const P = "/products/";
 export const STARTER_PRODUCTS: StarterProduct[] = [
   // ── Braids & hair extensions ────────────────────────────────────────────
   {
-    id: "darling-braids", name: "Darling Braids (Makeba, Abuja Long & more)", category_id: "braids-hair", price_kes: 70,
-    short_description: "KSh 70 to 85 a pack. Genuine Darling stock in plain colours and blends.",
-    description: "Genuine Darling braids, not copies, so they're soft, easy to install and the colour holds. Makeba long and short, Abuja Long and more, in black, brown, blonde and colour blends like #1/blue, #1/350 and #1/ivory. KSh 70 to 85 a pack depending on the style. Tell us the colour and how many packs you need.",
-    image_url: P + "01-darling-braids-wall.jpg", featured: 1,
+    id: "darling-abuja-long", name: "Darling Abuja Long", category_id: "braids-hair", price_kes: 80,
+    short_description: "Genuine Darling pre-stretched braids, long. KSh 80 a pack.",
+    description: "Darling Abuja Long braids: soft, easy to install and the colour holds. KSh 80 a pack. Tell us the colour and how many packs you need.",
+    image_url: P + "b2-darling-abuja-long.jpg", featured: 1,
   },
   {
-    id: "ombre-braids", name: "Ombre Braids (long & short)", category_id: "braids-hair", price_kes: null,
-    short_description: "Two-tone ombre packs in long and short lengths.",
-    description: "Ombre braiding packs that fade from one colour to another, in long and short lengths. Message us for colours and today's price.",
-    image_url: P + "04-ombre-braids.jpg", featured: 0,
+    id: "darling-abuja-short", name: "Darling Abuja Short", category_id: "braids-hair", price_kes: 80,
+    short_description: "Genuine Darling braids, short length. KSh 80 a pack.",
+    description: "Darling Abuja Short braids for shorter styles and bobs. KSh 80 a pack. Tell us the colour and how many packs you need.",
+    image_url: P + "b2-darling-abuja-short.jpg", featured: 0,
+  },
+  {
+    id: "lush-makeba", name: "Lush Makeba Braids", category_id: "braids-hair", price_kes: 65,
+    short_description: "Makeba braids in plain colours and blends. KSh 65 a pack.",
+    description: "Lush Makeba braids in black, brown and colour blends. KSh 65 a pack. Tell us the colour and how many packs you need.",
+    image_url: P + "b2-lush-makeba.jpg", featured: 0,
+  },
+  {
+    id: "darling-taji-braid", name: "Darling Taji Braid", category_id: "braids-hair", price_kes: 80,
+    short_description: "Genuine Darling braids. KSh 80 a pack.",
+    description: "Darling Taji Braid, KSh 80 a pack. Ask us for the colours in stock.",
+    image_url: P + "b2-darling-taji-braid.jpg", featured: 0,
+  },
+  {
+    id: "rwandese-braid", name: "Rwandese Braid", category_id: "braids-hair", price_kes: 65,
+    short_description: "Bright and ombre colours. KSh 65 a pack.",
+    description: "Rwandese braids in bright and ombre colours, KSh 65 a pack.",
+    image_url: P + "b2-rwandese-braid.jpg", featured: 0,
+  },
+  {
+    id: "songa-braids", name: "Songa Braids", category_id: "braids-hair", price_kes: 250,
+    short_description: "Colourful pre-cut braids. KSh 250.",
+    description: "Songa braids in fun colours, KSh 250.",
+    image_url: P + "b2-songa-braids.jpg", featured: 0,
+  },
+  {
+    id: "ombre-braids", name: "Ombre Braids (long & short)", category_id: "braids-hair", price_kes: 250,
+    short_description: "Two-tone ombre packs, long or short. KSh 250 each.",
+    description: "Ombre braiding packs that fade from one colour to another, in long and short lengths. KSh 250 each, long or short. Message us for the colours in stock.",
+    image_url: P + "b2-ombre-braids.jpg", featured: 0,
   },
   {
     id: "darling-bonjour-curls", name: "Darling Bonjour Curls", category_id: "braids-hair", price_kes: 350,
     short_description: "Bouncy curls for a full, soft look. KSh 350 a pack.",
     description: "Darling Bonjour Curls give you soft, bouncy curls that install fast and look full. KSh 350 a pack.",
-    image_url: null, featured: 0,
+    image_url: P + "b2-darling-bonjour-curls.jpg", featured: 0,
   },
   {
     id: "darling-zouk-bulk-long", name: "Darling Zouk Bulk Long", category_id: "braids-hair", price_kes: 280,
@@ -73,7 +103,31 @@ export const STARTER_PRODUCTS: StarterProduct[] = [
     id: "darling-cute-curl-pony", name: "Darling Cute Curl Pony", category_id: "braids-hair", price_kes: 600,
     short_description: "Big, bouncy curls without a long install. Brown, blonde and black.",
     description: "Darling Cute Curl Pony gives you big, bouncy curls in minutes, without a long install. Available in brown, blonde and black shades. KSh 600 a pack.",
-    image_url: null, featured: 0,
+    image_url: P + "b2-darling-cute-curl-pony.jpg", featured: 0,
+  },
+  {
+    id: "darling-havana-plus", name: "Darling Havana Plus", category_id: "braids-hair", price_kes: 550,
+    short_description: "Twist hair for quick, full styles. KSh 550.",
+    description: "Darling Havana Plus twist hair for full, quick-to-install styles. KSh 550 a pack.",
+    image_url: P + "b2-darling-havana-plus.jpg", featured: 0,
+  },
+  {
+    id: "darling-jazzy-curl", name: "Darling Jazzy Curl", category_id: "braids-hair", price_kes: 550,
+    short_description: "Curly crochet hair. KSh 550.",
+    description: "Darling Jazzy Curl crochet hair for big, curly volume. KSh 550 a pack.",
+    image_url: P + "b2-darling-jazzy-curl.jpg", featured: 0,
+  },
+  {
+    id: "darling-natural-twist", name: "Darling Natural Twist", category_id: "braids-hair", price_kes: 550,
+    short_description: "Kinky twist hair with a natural look. KSh 550.",
+    description: "Darling Natural Twist for a soft, natural-looking twist style. KSh 550 a pack.",
+    image_url: P + "b2-darling-natural-twist.jpg", featured: 0,
+  },
+  {
+    id: "coco-twist", name: "Coco Twist", category_id: "braids-hair", price_kes: 500,
+    short_description: "Curly twist crochet hair. KSh 500.",
+    description: "Coco Twist curly crochet hair, KSh 500 a pack.",
+    image_url: P + "b2-coco-twist.jpg", featured: 0,
   },
   {
     id: "darling-italian-curls", name: "Darling Italian Curls (crochet)", category_id: "braids-hair", price_kes: 580,
@@ -220,13 +274,19 @@ export const STARTER_PRODUCTS: StarterProduct[] = [
     image_url: null, featured: 0,
   },
   {
-    id: "cluster-lash-kit", name: "Cluster Lash Kit (8, 9 & 10mm)", category_id: "makeup", price_kes: 350,
+    id: "cluster-lash-kit", name: "DIY Lash Extension Kit (8, 9 & 10mm)", category_id: "makeup", price_kes: 350,
     short_description: "Lashes in 8, 9 and 10mm with bond and seal.",
     description: "Salon lashes at home. The cluster lash kit has 8mm, 9mm and 10mm lashes with bond and seal, everything you need for a full, fluffy set. KSh 350 a kit.",
-    image_url: null, featured: 0,
+    image_url: P + "b2-diy-lash-extension-kit.jpg", featured: 0,
   },
 
   // ── Haircare ────────────────────────────────────────────────────────────
+  {
+    id: "diy-eyelash-extensions-2-trays", name: "DIY Eyelash Extensions (2 trays)", category_id: "makeup", price_kes: 400,
+    short_description: "Two trays of cluster lashes. KSh 400.",
+    description: "DIY eyelash extensions, two trays of cluster lashes for a full set at home. KSh 400.",
+    image_url: P + "b2-diy-eyelash-extensions-2-trays.jpg", featured: 0,
+  },
   {
     id: "bamsi-shampoo", name: "Bamsi Shampoo", category_id: "haircare", price_kes: 70,
     short_description: "250ml KSh 70 · 500ml KSh 120 · 1 litre KSh 200 · 5 litres KSh 370.",
@@ -248,6 +308,18 @@ export const STARTER_PRODUCTS: StarterProduct[] = [
   },
 
   // ── Salon & barber supplies ─────────────────────────────────────────────
+  {
+    id: "dexe-black-shampoo-hair-dye", name: "Dexe Black Shampoo Hair Dye", category_id: "haircare", price_kes: 50,
+    short_description: "Wash-in black hair colour. KSh 50 a sachet.",
+    description: "Dexe Black shampoo hair dye: colours grey hair black as you wash. KSh 50 a sachet. Ask us about buying a full box.",
+    image_url: P + "b2-dexe-black-shampoo-hair-dye.jpg", featured: 0,
+  },
+  {
+    id: "subaru-hair-colorant", name: "Subaru Hair Colorant", category_id: "haircare", price_kes: 70,
+    short_description: "Hair colour in several shades. KSh 70.",
+    description: "Subaru hair colorant, KSh 70. Ask us for the shades in stock.",
+    image_url: P + "b2-subaru-hair-colorant.jpg", featured: 0,
+  },
   {
     id: "bamsi-5-litre-jerrycan", name: "Bamsi 5 Litre Jerrycan (for salons)", category_id: "salon-barber", price_kes: 370,
     short_description: "Shampoo or conditioner, KSh 370 each. Both for KSh 740.",
@@ -293,6 +365,48 @@ export const STARTER_PRODUCTS: StarterProduct[] = [
     image_url: null, featured: 0,
   },
   {
+    id: "caflon-stud-earrings", name: "Caflon Stud Earrings", category_id: "accessories", price_kes: 150,
+    short_description: "Gold studs, KSh 150 a pair.",
+    description: "Caflon stud earrings, KSh 150 a pair.",
+    image_url: P + "b2-caflon-stud-earrings.jpg", featured: 0,
+  },
+  {
+    id: "fashion-earrings", name: "Fashion Earrings", category_id: "accessories", price_kes: 100,
+    short_description: "Statement gold drops and hoops. KSh 100.",
+    description: "Fashion earrings: gold drops, hoops and statement pairs, KSh 100.",
+    image_url: P + "b2-fashion-earrings.jpg", featured: 0,
+  },
+  {
+    id: "brown-hair-beads", name: "Brown Hair Beads", category_id: "accessories", price_kes: 5,
+    short_description: "Beads for braids and locs. KSh 5 each.",
+    description: "Brown hair beads for braids and locs, KSh 5 each.",
+    image_url: P + "b2-brown-hair-beads.jpg", featured: 0,
+  },
+  {
+    id: "coloured-hair-beads", name: "Coloured Hair Beads", category_id: "accessories", price_kes: 2.5,
+    short_description: "Bright beads for braids. KSh 2.50 each.",
+    description: "Coloured hair beads for braids and kids' styles, KSh 2.50 each.",
+    image_url: P + "b2-coloured-hair-beads.jpg", featured: 0,
+  },
+  {
+    id: "head-band", name: "Head Band", category_id: "accessories", price_kes: 100,
+    short_description: "Stretchy everyday headband. KSh 100.",
+    description: "Stretchy head band in cream, beige, lilac and black. KSh 100.",
+    image_url: P + "b2-head-band.jpg", featured: 0,
+  },
+  {
+    id: "omg-bow-headband", name: "OMG Bow Headband", category_id: "accessories", price_kes: 150,
+    short_description: "Soft bow headband. KSh 150.",
+    description: "OMG bow headband, soft and fluffy, keeps hair off your face while you wash or do makeup. KSh 150.",
+    image_url: P + "b2-omg-bow-headband.jpg", featured: 0,
+  },
+  {
+    id: "scrunchie-hairbands", name: "Scrunchie Hairbands", category_id: "accessories", price_kes: 30,
+    short_description: "Big KSh 50, small KSh 30.",
+    description: "Velvet scrunchie hairbands in black, white, yellow, red and more. Big KSh 50, small KSh 30.",
+    image_url: P + "b2-scrunchie-hairbands.jpg", featured: 0,
+  },
+  {
     id: "character-key-holders", name: "Character Key Holders", category_id: "accessories", price_kes: 200,
     short_description: "Marvel, Hello Kitty, Snoopy and more. KSh 200 each.",
     description: "Character key holders (Marvel, Hello Kitty, Snoopy and more), KSh 200 each. Great for school bags and house keys.",
@@ -307,6 +421,12 @@ export const STARTER_PRODUCTS: StarterProduct[] = [
     image_url: P + "11-kids-curls-sasha.jpg", featured: 0,
   },
   {
+    id: "kids-hair-clips", name: "Kids Hair Clips", category_id: "baby-care", price_kes: 50,
+    short_description: "Cute character clips. KSh 50 each, KSh 250 a full card.",
+    description: "Colourful character hair clips for kids, KSh 50 each or KSh 250 for a full card.",
+    image_url: P + "b2-kids-hair-clips.jpg", featured: 0,
+  },
+  {
     id: "kids-ponytails", name: "Kids Ponytails", category_id: "baby-care", price_kes: 250,
     short_description: "Easy ponytails for little ones. KSh 250.",
     description: "Ponytails made for kids' styles, KSh 250.",
@@ -315,8 +435,8 @@ export const STARTER_PRODUCTS: StarterProduct[] = [
   {
     id: "kids-temple-curls", name: "Kids Temple Curls", category_id: "baby-care", price_kes: 300,
     short_description: "Curly hair for kids' styles. KSh 300.",
-    description: "Temple Curls for kids' styles, KSh 300.",
-    image_url: null, featured: 0,
+    description: "Temple Curls for kids' styles, in colours including burgundy and blue. KSh 300.",
+    image_url: P + "b2-kids-temple-curls.jpg", featured: 0,
   },
 ];
 
@@ -326,7 +446,7 @@ We started this business out of a genuine love for skincare and beauty, and a be
 
 As a family business, we treat every customer like a neighbour, not just a sale. Whether you're building your first skincare routine or looking for a trusted everyday product, we're here to help you find what works for you.
 
-In the shop you'll find genuine Darling braids (Makeba, Abuja Long, ombre, curls and crochet styles), perfume gift sets and oil refills at KSh 30 per ml, skincare and makeup favourites, and supplies for salons and barbershops.
+In the shop you'll find Darling and Lush braids (Abuja Long and Short, Makeba, ombre, curls, twists and crochet styles), perfume gift sets and oil refills at KSh 30 per ml, skincare and makeup favourites, and supplies for salons and barbershops.
 
 To order, tap "Order on WhatsApp" on any product and we'll confirm price, stock and delivery with you. We deliver in Nakuru and the surrounding areas, or visit us Monday to Saturday, 9 AM to 6 PM.`;
 
