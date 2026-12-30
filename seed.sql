@@ -4,13 +4,13 @@
 
 UPDATE settings SET
   business_name     = 'Darim Luxe Cosmetics',
-  phone              = '0700 000 000',            -- PLACEHOLDER
-  whatsapp_number    = '254700000000',              -- PLACEHOLDER
-  email              = 'hello@darimcosmetics.co.ke', -- PLACEHOLDER
-  address             = 'Nakuru, Kenya', -- PLACEHOLDER
-  hours              = 'Mon–Sat 9:00 AM – 6:00 PM', -- PLACEHOLDER
-  map_url            = 'https://maps.google.com',   -- PLACEHOLDER
-  instagram_url      = 'https://instagram.com/darimluxe', -- PLACEHOLDER
+  phone              = '0700 000 000',           
+  whatsapp_number    = '254700000000',             
+  email              = 'darimluxe@gmail.com',
+  address             = 'Nakuru, Kenya',
+  hours              = 'Mon–Sat 9:00 AM – 6:00 PM',
+  map_url            = 'https://maps.google.com',  
+  instagram_url      = 'https://instagram.com/darimluxe',
   announcement_text  = 'Order via WhatsApp for same-day Nakuru delivery'
 WHERE id = 1;
 
