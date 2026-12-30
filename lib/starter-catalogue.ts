@@ -187,7 +187,7 @@ export const STARTER_PRODUCTS: StarterProduct[] = [
     id: "miss-look-magic-lip-gloss", name: "Miss Look Magic Flavoured Lip Gloss (25ml)", category_id: "makeup", price_kes: 50,
     short_description: "Flavoured gloss, KSh 50 each.",
     description: "Miss Look Magic flavoured lip gloss, 25ml. A sweet, glossy finish for everyday wear. KSh 50 each.",
-    image_url: null, featured: 0,
+    image_url: P + "18-miss-look-magic-lip-gloss.jpg", featured: 0,
   },
   {
     id: "sleek-lush-matte-lip-gloss", name: "Sleek Lush Matte Lip Gloss", category_id: "makeup", price_kes: 200,
@@ -244,7 +244,7 @@ export const STARTER_PRODUCTS: StarterProduct[] = [
     id: "olive-hair-oil-250ml", name: "Olive Hair Oil (250ml)", category_id: "haircare", price_kes: 250,
     short_description: "Nourishing olive oil for hair, KSh 250 for 250ml.",
     description: "Olive hair oil to moisturise and add shine to dry hair and scalp. 250ml bottle, KSh 250.",
-    image_url: null, featured: 0,
+    image_url: P + "19-olive-hair-oil-250ml.jpg", featured: 0,
   },
 
   // ── Salon & barber supplies ─────────────────────────────────────────────
