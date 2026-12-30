@@ -234,6 +234,13 @@ export const STARTER_PRODUCTS: StarterProduct[] = [
     image_url: null, featured: 0,
   },
 
+  {
+    id: "olive-hair-oil-250ml", name: "Olive Hair Oil (250ml)", category_id: "haircare", price_kes: 250,
+    short_description: "Nourishing olive oil for hair, KSh 250 for 250ml.",
+    description: "Olive hair oil to moisturise and add shine to dry hair and scalp. 250ml bottle, KSh 250.",
+    image_url: null, featured: 0,
+  },
+
   // ── Salon & barber supplies ─────────────────────────────────────────────
   {
     id: "bamsi-5-litre-jerrycan", name: "Bamsi 5 Litre Jerrycan (for salons)", category_id: "salon-barber", price_kes: 370,
