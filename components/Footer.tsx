@@ -18,9 +18,9 @@ export default async function Footer() {
           <h4 className="text-xs uppercase tracking-widest font-semibold text-brand-black mb-4">Shop</h4>
           <ul className="space-y-2.5 text-sm text-ink-500">
             <li><Link href="/shop" className="hover:text-gold-600 transition-colors">All Products</Link></li>
+            <li><Link href="/shop/braids-hair" className="hover:text-gold-600 transition-colors">Braids &amp; Hair</Link></li>
+            <li><Link href="/shop/body-fragrance" className="hover:text-gold-600 transition-colors">Perfumes</Link></li>
             <li><Link href="/shop/skincare" className="hover:text-gold-600 transition-colors">Skincare</Link></li>
-            <li><Link href="/shop/haircare" className="hover:text-gold-600 transition-colors">Haircare</Link></li>
-            <li><Link href="/shop/makeup" className="hover:text-gold-600 transition-colors">Makeup</Link></li>
           </ul>
         </div>
         <div>

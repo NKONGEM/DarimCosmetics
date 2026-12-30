@@ -1,4 +1,5 @@
 import { getDB } from "./db";
+import { ABOUT_PAGE_TEXT, SHOP_MAP_URL, STARTER_CATEGORIES, STARTER_PRODUCTS } from "./starter-catalogue";
 
 export interface Category {
   id: string;
@@ -57,6 +58,19 @@ export async function getSettings(): Promise<Settings> {
 export async function getCategories(): Promise<Category[]> {
   const db = getDB();
   const { results } = await db.prepare("SELECT * FROM categories ORDER BY sort_order").all<Category>();
+  return results;
+}
+
+/** Categories that have at least one published product: what the public site shows. */
+export async function getShopCategories(): Promise<Category[]> {
+  const db = getDB();
+  const { results } = await db
+    .prepare(
+      `SELECT c.* FROM categories c
+       WHERE EXISTS (SELECT 1 FROM products p WHERE p.category_id = c.id AND p.status = 'published')
+       ORDER BY c.sort_order`
+    )
+    .all<Category>();
   return results;
 }
 
@@ -222,4 +236,65 @@ export async function updateSettings(data: Partial<Settings>): Promise<void> {
       data.announcement_text
     )
     .run();
+}
+
+/**
+ * One-click setup from /admin/setup. Safe to run more than once:
+ * - categories get their new names and order (new ones are added),
+ * - starter products are added only if they don't exist yet (edits are kept),
+ * - the [SAMPLE] demo products are hidden (set to draft, not deleted),
+ * - the About text and map link are filled in only if they're still placeholders.
+ * Returns how many new products were added.
+ */
+export async function loadStarterCatalogue(): Promise<number> {
+  const db = getDB();
+  const before = await db.prepare("SELECT COUNT(*) AS n FROM products").first<{ n: number }>();
+
+  const statements = [
+    ...STARTER_CATEGORIES.map((c) =>
+      db
+        .prepare(
+          `INSERT INTO categories (id, name, description, sort_order) VALUES (?,?,?,?)
+           ON CONFLICT(id) DO UPDATE SET name=excluded.name, description=excluded.description, sort_order=excluded.sort_order`
+        )
+        .bind(c.id, c.name, c.description, c.sort_order)
+    ),
+    ...STARTER_PRODUCTS.map((p) =>
+      db
+        .prepare(
+          `INSERT OR IGNORE INTO products
+           (id, name, category_id, price_kes, short_description, description, image_url, in_stock, featured, status, seo_title, seo_description)
+           VALUES (?,?,?,?,?,?,?,1,?,'published',?,?)`
+        )
+        .bind(
+          p.id,
+          p.name,
+          p.category_id,
+          p.price_kes,
+          p.short_description,
+          p.description,
+          p.image_url,
+          p.featured,
+          `${p.name} | Darim Luxe Cosmetics, Nakuru`,
+          p.short_description
+        )
+    ),
+    db.prepare(`UPDATE products SET status='draft', featured=0, updated_at=datetime('now') WHERE name LIKE '%[SAMPLE]%'`),
+    db
+      .prepare(
+        `UPDATE pages SET content=?, seo_description=?, updated_at=datetime('now')
+         WHERE id='about' AND (content IS NULL OR content LIKE 'PLACEHOLDER%')`
+      )
+      .bind(
+        ABOUT_PAGE_TEXT,
+        "Darim Luxe Cosmetics is a Nakuru beauty shop for genuine Darling braids, perfumes, skincare and makeup. Order on WhatsApp."
+      ),
+    db
+      .prepare(`UPDATE settings SET map_url=? WHERE id=1 AND (map_url IS NULL OR map_url='' OR map_url='https://maps.google.com')`)
+      .bind(SHOP_MAP_URL),
+  ];
+  await db.batch(statements);
+
+  const after = await db.prepare("SELECT COUNT(*) AS n FROM products").first<{ n: number }>();
+  return (after?.n ?? 0) - (before?.n ?? 0);
 }

@@ -1,10 +1,10 @@
 import Link from "next/link";
-import { getCategories, getSettings } from "@/lib/data";
+import { getShopCategories, getSettings } from "@/lib/data";
 import { buildWhatsAppGeneralLink } from "@/lib/whatsapp";
 import MobileNav from "@/components/MobileNav";
 
 export default async function Header() {
-  const [categories, settings] = await Promise.all([getCategories(), getSettings()]);
+  const [categories, settings] = await Promise.all([getShopCategories(), getSettings()]);
 
   return (
     <>
@@ -13,7 +13,7 @@ export default async function Header() {
           {settings.announcement_text}
           {"  ·  "}
           <Link href="/contact" className="text-gold-300 hover:text-gold-500 underline underline-offset-2">
-            Book a free beauty consultation
+            Ask us for beauty advice
           </Link>
         </div>
       )}
@@ -43,9 +43,6 @@ export default async function Header() {
                 {c.name}
               </Link>
             ))}
-            <Link href="/contact" className="text-ink-500 hover:text-brand-black transition-colors">
-              Consultations
-            </Link>
             <Link href="/about" className="text-ink-500 hover:text-brand-black transition-colors">
               About Us
             </Link>

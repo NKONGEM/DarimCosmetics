@@ -17,7 +17,6 @@ export default function MobileNav({
     { href: "/", label: "Home" },
     { href: "/shop", label: "Shop" },
     ...categories.map((c) => ({ href: `/shop/${c.id}`, label: c.name })),
-    { href: "/contact", label: "Consultations" },
     { href: "/about", label: "About Us" },
     { href: "/contact", label: "Contact" },
   ];

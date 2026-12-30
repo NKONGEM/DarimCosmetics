@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getCategories, getProducts } from "@/lib/data";
+import { getShopCategories, getProducts } from "@/lib/data";
 import CategoryCard from "@/components/CategoryCard";
 import ProductCard from "@/components/ProductCard";
 
@@ -8,11 +8,11 @@ export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: "Shop All Categories",
-  description: "Browse skincare, haircare, makeup and body care at Darim Luxe Cosmetics.",
+  description: "Shop genuine Darling braids, perfumes, skincare and makeup at Darim Luxe Cosmetics in Nakuru. Order on WhatsApp.",
 };
 
 export default async function ShopPage() {
-  const [categories, products] = await Promise.all([getCategories(), getProducts()]);
+  const [categories, products] = await Promise.all([getShopCategories(), getProducts()]);
 
   return (
     <>
