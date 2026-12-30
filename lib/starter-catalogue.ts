@@ -310,8 +310,8 @@ export const STARTER_PRODUCTS: StarterProduct[] = [
   // ── Salon & barber supplies ─────────────────────────────────────────────
   {
     id: "dexe-black-shampoo-hair-dye", name: "Dexe Black Shampoo Hair Dye", category_id: "haircare", price_kes: 50,
-    short_description: "Wash-in black hair colour. KSh 50 a sachet.",
-    description: "Dexe Black shampoo hair dye: colours grey hair black as you wash. KSh 50 a sachet. Ask us about buying a full box.",
+    short_description: "KSh 50 a sachet. Wholesale: box of 10 sachets for KSh 200.",
+    description: "Dexe Black shampoo hair dye: colours grey hair black as you wash. KSh 50 a sachet, or KSh 200 wholesale for a box of 10 sachets.",
     image_url: P + "b2-dexe-black-shampoo-hair-dye.jpg", featured: 0,
   },
   {
