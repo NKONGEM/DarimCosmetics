@@ -150,15 +150,15 @@ export const STARTER_PRODUCTS: StarterProduct[] = [
     image_url: P + "07-perfume-9pm.jpg", featured: 1,
   },
   {
-    id: "perfume-set-mousuf", name: "Mousuf Perfume Gift Set (2 × 50ml)", category_id: "body-fragrance", price_kes: 450,
-    short_description: "Warm eau de parfum in a 2 × 50ml gift box. KSh 450.",
-    description: "Mousuf eau de parfum in a gift box with two 50ml bottles. KSh 450.",
+    id: "perfume-set-mousuf", name: "Mousuf Perfume Gift Set (2 × 50ml)", category_id: "body-fragrance", price_kes: 700,
+    short_description: "Two 50ml eau de parfum bottles for KSh 700, or one for KSh 450.",
+    description: "Mousuf eau de parfum: a warm scent. The gift box has two 50ml bottles for KSh 700. Buying just one? It's KSh 450.",
     image_url: P + "07-perfume-mousuf.jpg", featured: 0,
   },
   {
-    id: "perfume-set-now-women", name: "NOW Women Perfume Gift Set (2 × 50ml)", category_id: "body-fragrance", price_kes: 450,
-    short_description: "Soft, pretty eau de parfum in a 2 × 50ml gift box. KSh 450.",
-    description: "NOW Women eau de parfum in a gift box with two 50ml bottles. KSh 450.",
+    id: "perfume-set-now-women", name: "NOW Women Perfume Gift Set (2 × 50ml)", category_id: "body-fragrance", price_kes: 700,
+    short_description: "Two 50ml eau de parfum bottles for KSh 700, or one for KSh 450.",
+    description: "NOW Women eau de parfum: a soft, pretty scent. The gift box has two 50ml bottles for KSh 700. Buying just one? It's KSh 450.",
     image_url: P + "07-perfume-now-women.jpg", featured: 0,
   },
   {
