@@ -184,6 +184,12 @@ export const STARTER_PRODUCTS: StarterProduct[] = [
     image_url: P + "14-lip-oils.jpg", featured: 0,
   },
   {
+    id: "miss-look-magic-lip-gloss", name: "Miss Look Magic Flavoured Lip Gloss (25ml)", category_id: "makeup", price_kes: 50,
+    short_description: "Flavoured gloss, KSh 50 each.",
+    description: "Miss Look Magic flavoured lip gloss, 25ml. A sweet, glossy finish for everyday wear. KSh 50 each.",
+    image_url: null, featured: 0,
+  },
+  {
     id: "sleek-lush-matte-lip-gloss", name: "Sleek Lush Matte Lip Gloss", category_id: "makeup", price_kes: 200,
     short_description: "Classic red, berry and deep plum.",
     description: "Sleek Lush matte lip gloss in classic red, berry and deep plum. Long-lasting colour. KSh 200 each.",
