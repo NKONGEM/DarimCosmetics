@@ -1,5 +1,5 @@
 import { getDB } from "./db";
-import { ABOUT_PAGE_TEXT, SHOP_HOURS, SHOP_MAP_URL, STARTER_CATEGORIES, STARTER_PRODUCTS } from "./starter-catalogue";
+import { ABOUT_PAGE_TEXT, REMOVED_PRODUCT_IDS, SHOP_HOURS, SHOP_MAP_URL, STARTER_CATEGORIES, STARTER_PRODUCTS } from "./starter-catalogue";
 
 export interface Category {
   id: string;
@@ -242,6 +242,7 @@ export async function updateSettings(data: Partial<Settings>): Promise<void> {
  * One-click setup from /admin/setup. Safe to run more than once:
  * - categories get their new names and order (new ones are added),
  * - starter products are added only if they don't exist yet (edits are kept),
+ *   and a price is filled in only where the product still says "Ask for price",
  * - the [SAMPLE] demo products are hidden (set to draft, not deleted),
  * - the About text, map link and opening hours are filled in only if they're still placeholders.
  * Returns how many new products were added.
@@ -278,6 +279,18 @@ export async function loadStarterCatalogue(): Promise<number> {
           `${p.name} | Darim Luxe Cosmetics, Nakuru`,
           p.short_description
         )
+    ),
+    // Fill in prices confirmed after the first load, only where the site still says "Ask for price".
+    ...STARTER_PRODUCTS.filter((p) => p.price_kes !== null).map((p) =>
+      db
+        .prepare(
+          `UPDATE products SET price_kes=?, short_description=?, description=?, seo_description=?, updated_at=datetime('now')
+           WHERE id=? AND price_kes IS NULL`
+        )
+        .bind(p.price_kes, p.short_description, p.description, p.short_description, p.id)
+    ),
+    ...REMOVED_PRODUCT_IDS.map((id) =>
+      db.prepare(`UPDATE products SET status='draft', featured=0, updated_at=datetime('now') WHERE id=?`).bind(id)
     ),
     db.prepare(`UPDATE products SET status='draft', featured=0, updated_at=datetime('now') WHERE name LIKE '%[SAMPLE]%'`),
     db

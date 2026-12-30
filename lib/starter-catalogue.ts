@@ -150,15 +150,15 @@ export const STARTER_PRODUCTS: StarterProduct[] = [
     image_url: P + "07-perfume-9pm.jpg", featured: 1,
   },
   {
-    id: "perfume-set-mousuf", name: "Mousuf Perfume Gift Set (2 × 50ml)", category_id: "body-fragrance", price_kes: null,
-    short_description: "Warm eau de parfum in a two-bottle gift box.",
-    description: "Mousuf eau de parfum in a two-bottle 50ml gift box. Message us for today's price.",
+    id: "perfume-set-mousuf", name: "Mousuf Perfume Gift Set (2 × 50ml)", category_id: "body-fragrance", price_kes: 700,
+    short_description: "Two 50ml eau de parfum bottles for KSh 700, or one for KSh 450.",
+    description: "Mousuf eau de parfum: a warm scent. The gift box has two 50ml bottles for KSh 700. Buying just one? It's KSh 450.",
     image_url: P + "07-perfume-mousuf.jpg", featured: 0,
   },
   {
-    id: "perfume-set-now-women", name: "NOW Women Perfume Gift Set (2 × 50ml)", category_id: "body-fragrance", price_kes: null,
-    short_description: "Soft, pretty eau de parfum in a two-bottle gift box.",
-    description: "NOW Women eau de parfum in a two-bottle 50ml gift box. Message us for today's price.",
+    id: "perfume-set-now-women", name: "NOW Women Perfume Gift Set (2 × 50ml)", category_id: "body-fragrance", price_kes: 700,
+    short_description: "Two 50ml eau de parfum bottles for KSh 700, or one for KSh 450.",
+    description: "NOW Women eau de parfum: a soft, pretty scent. The gift box has two 50ml bottles for KSh 700. Buying just one? It's KSh 450.",
     image_url: P + "07-perfume-now-women.jpg", featured: 0,
   },
   {
@@ -222,12 +222,6 @@ export const STARTER_PRODUCTS: StarterProduct[] = [
     short_description: "For an even, bright glow. KSh 150 a bar.",
     description: "Turmeric ayurvedic soap for an even, bright glow. KSh 150 a bar.",
     image_url: P + "b3-turmeric-ayurvedic-soap-75g.jpg", featured: 0,
-  },
-  {
-    id: "turmeric-body-oil", name: "Turmeric Body Oil (200ml)", category_id: "skincare", price_kes: null,
-    short_description: "Glow-boosting turmeric body oil.",
-    description: "Turmeric body oil, 200ml. Message us for today's price.",
-    image_url: P + "16-turmeric-oil.jpg", featured: 0,
   },
 
   // ── Makeup & lashes ─────────────────────────────────────────────────────
@@ -481,6 +475,9 @@ export const STARTER_PRODUCTS: StarterProduct[] = [
     image_url: P + "b2-kids-temple-curls.jpg", featured: 0,
   },
 ];
+
+/** Products taken off the site on the owner's request. Loading hides them (sets them to draft). */
+export const REMOVED_PRODUCT_IDS = ["turmeric-body-oil"];
 
 export const ABOUT_PAGE_TEXT = `We're Dorcas and Munene, a family-run cosmetics shop in Nakuru, and we opened our doors in 2025.
 

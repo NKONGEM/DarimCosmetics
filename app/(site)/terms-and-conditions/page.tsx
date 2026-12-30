@@ -53,7 +53,7 @@ export default async function TermsAndConditionsPage() {
     {
       heading: "Delivery and collection",
       paragraphs: [
-        "We deliver within Nakuru and surrounding areas, and can send orders to other towns through a courier or matatu parcel service. We will confirm the delivery cost and expected delivery time when we confirm your order.",
+        "We deliver within Nakuru and surrounding areas only. We will confirm the delivery cost and expected delivery time when we confirm your order.",
         "Delivery times are estimates. We are not responsible for delays caused by couriers, weather, road conditions or other events outside our control, but we will keep you updated.",
         "Please check your parcel when you receive it. If anything is missing, damaged or wrong, tell us within 48 hours of delivery so that we can put it right.",
         "You are also welcome to collect your order from our shop during opening hours.",

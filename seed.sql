@@ -6,7 +6,7 @@ UPDATE settings SET
   business_name     = 'Darim Luxe Cosmetics',
   phone              = '0700 000 000',            -- PLACEHOLDER
   whatsapp_number    = '254700000000',              -- PLACEHOLDER
-  email              = 'hello@darimcosmetics.co.ke', -- PLACEHOLDER
+  email              = 'darimluxe@gmail.com',
   address             = 'Nakuru, Kenya', -- PLACEHOLDER
   hours              = 'Mon–Sat 9:00 AM – 6:00 PM', -- PLACEHOLDER
   map_url            = 'https://maps.google.com',   -- PLACEHOLDER
