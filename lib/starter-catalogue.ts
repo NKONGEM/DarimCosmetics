@@ -97,7 +97,7 @@ export const STARTER_PRODUCTS: StarterProduct[] = [
     id: "darling-zouk-bulk-long", name: "Darling Zouk Bulk Long", category_id: "braids-hair", price_kes: 280,
     short_description: "Long, soft waves for boho braids and goddess locs.",
     description: "Darling Zouk Bulk Long: long, soft waves for boho braids and goddess locs. KSh 280 a pack.",
-    image_url: null, featured: 0,
+    image_url: P + "b3-darling-zouk-bulk-long-video-still.jpg", featured: 0,
   },
   {
     id: "darling-cute-curl-pony", name: "Darling Cute Curl Pony", category_id: "braids-hair", price_kes: 600,
@@ -191,19 +191,25 @@ export const STARTER_PRODUCTS: StarterProduct[] = [
     id: "collagen-serum", name: "Collagen Serum", category_id: "skincare", price_kes: 450,
     short_description: "For plump, smooth-looking skin.",
     description: "Collagen serum for plump, smooth-looking skin. KSh 450 a bottle.",
-    image_url: null, featured: 0,
+    image_url: P + "b3-collagen-serum.jpg", featured: 0,
   },
   {
-    id: "vitamin-c-serum", name: "Vitamin C Serum", category_id: "skincare", price_kes: 350,
+    id: "vitamin-c-serum", name: "Dr Rashel Vitamin C Serum", category_id: "skincare", price_kes: 350,
     short_description: "For bright, even-looking skin.",
     description: "Vitamin C serum for a bright, even glow. KSh 350.",
-    image_url: null, featured: 0,
+    image_url: P + "b3-dr-rashel-vitamin-c-serum.jpg", featured: 0,
   },
   {
     id: "dr-rashel-spf60-sun-cream", name: "Dr Rashel SPF 60 Sun Cream", category_id: "skincare", price_kes: 400,
     short_description: "Everyday sun protection.",
     description: "Dr Rashel SPF 60 sun cream for everyday protection. KSh 400.",
-    image_url: null, featured: 0,
+    image_url: P + "b3-dr-rashel-spf-60-sun-cream.jpg", featured: 0,
+  },
+  {
+    id: "simple-soothing-toner-200ml", name: "Simple Soothing Facial Toner (200ml)", category_id: "skincare", price_kes: 800,
+    short_description: "Alcohol-free toner for sensitive skin. KSh 800.",
+    description: "Simple soothing facial toner, 200ml. Alcohol-free and gentle, with witch hazel and pro-vitamin B5. KSh 800.",
+    image_url: P + "b3-simple-soothing-toner-200ml.jpg", featured: 0,
   },
   {
     id: "apricot-face-scrub", name: "Apricot Face Scrub (340g)", category_id: "skincare", price_kes: 300,
@@ -212,10 +218,10 @@ export const STARTER_PRODUCTS: StarterProduct[] = [
     image_url: P + "17-apricot-scrub.jpg", featured: 0,
   },
   {
-    id: "turmeric-soap", name: "Turmeric Ayurvedic Soap", category_id: "skincare", price_kes: 150,
+    id: "turmeric-soap", name: "Turmeric Ayurvedic Soap (75g)", category_id: "skincare", price_kes: 150,
     short_description: "For an even, bright glow. KSh 150 a bar.",
     description: "Turmeric ayurvedic soap for an even, bright glow. KSh 150 a bar.",
-    image_url: null, featured: 0,
+    image_url: P + "b3-turmeric-ayurvedic-soap-75g.jpg", featured: 0,
   },
   {
     id: "turmeric-body-oil", name: "Turmeric Body Oil (200ml)", category_id: "skincare", price_kes: null,
@@ -259,19 +265,37 @@ export const STARTER_PRODUCTS: StarterProduct[] = [
     id: "matte-sleek-foundation", name: "Matte Sleek Foundation (12ml)", category_id: "makeup", price_kes: 150,
     short_description: "Smooth, matte finish that lasts all day.",
     description: "Matte Sleek foundation for a smooth, matte finish that lasts all day. KSh 150 for a 12ml tube. Ask us to help you find your shade.",
-    image_url: null, featured: 0,
+    image_url: P + "b3-sleek-matte-foundation.jpg", featured: 0,
+  },
+  {
+    id: "sleek-makeup-ponds", name: "Sleek Makeup Compact Powder (Ponds)", category_id: "makeup", price_kes: 200,
+    short_description: "Pressed powder compact. KSh 200.",
+    description: "Sleek makeup compact pressed powder for a smooth, matte finish. KSh 200.",
+    image_url: P + "b3-sleek-makeup-ponds.jpg", featured: 0,
+  },
+  {
+    id: "aface-ponds", name: "Aface Compact Powder (Ponds)", category_id: "makeup", price_kes: 150,
+    short_description: "Pressed powder compact. KSh 150.",
+    description: "Aface compact pressed powder, KSh 150.",
+    image_url: P + "b3-aface-ponds.jpg", featured: 0,
+  },
+  {
+    id: "roseleaf-ponds-super-large", name: "Roseleaf Compact Powder, Super Large (Ponds)", category_id: "makeup", price_kes: 200,
+    short_description: "Large pressed powder compact. KSh 200.",
+    description: "Roseleaf super large compact pressed powder, KSh 200.",
+    image_url: P + "b3-roseleaf-ponds-super-large.jpg", featured: 0,
   },
   {
     id: "volume-mascara", name: "Volume Mascara", category_id: "makeup", price_kes: 100,
     short_description: "Fuller lashes for KSh 100.",
     description: "Volume mascara, KSh 100. Pair it with an eye pencil for a full eye look for KSh 130.",
-    image_url: null, featured: 0,
+    image_url: P + "b3-volume-mascara.jpg", featured: 0,
   },
   {
-    id: "eye-pencil", name: "Eye Pencil", category_id: "makeup", price_kes: 30,
+    id: "eye-pencil", name: "Eye Pencil (Davis / Airwoman)", category_id: "makeup", price_kes: 30,
     short_description: "Black and brown, KSh 30.",
     description: "Eye pencils in black and brown, KSh 30 each.",
-    image_url: null, featured: 0,
+    image_url: P + "b3-eye-pencils-davis-airwoman.jpg", featured: 0,
   },
   {
     id: "cluster-lash-kit", name: "DIY Lash Extension Kit (8, 9 & 10mm)", category_id: "makeup", price_kes: 350,
@@ -321,6 +345,18 @@ export const STARTER_PRODUCTS: StarterProduct[] = [
     image_url: P + "b2-subaru-hair-colorant.jpg", featured: 0,
   },
   {
+    id: "aifasi-mousse-500ml", name: "AiFaSi Mousse (500ml)", category_id: "haircare", price_kes: 500,
+    short_description: "Styling mousse, 500ml. KSh 500.",
+    description: "AiFaSi styling mousse, 500ml, for soft hold and definition. KSh 500.",
+    image_url: P + "b3-aifasi-mousse-500ml.jpg", featured: 0,
+  },
+  {
+    id: "ors-olive-oil-wrap-set-mousse", name: "ORS Olive Oil Wrap/Set Mousse", category_id: "haircare", price_kes: 500,
+    short_description: "For wraps, roller sets and curls. KSh 500.",
+    description: "ORS Olive Oil wrap/set mousse for smooth wraps, roller sets and defined curls. KSh 500.",
+    image_url: P + "b3-ors-olive-oil-wrap-set-mousse.jpg", featured: 0,
+  },
+  {
     id: "bamsi-5-litre-jerrycan", name: "Bamsi 5 Litre Jerrycan (for salons)", category_id: "salon-barber", price_kes: 370,
     short_description: "Shampoo or conditioner, KSh 370 each. Both for KSh 740.",
     description: "Bamsi shampoo or conditioner in 5 litre jerrycans, KSh 370 each, or both for KSh 740. Enough to keep your basins running through the busy season.",
@@ -339,10 +375,10 @@ export const STARTER_PRODUCTS: StarterProduct[] = [
     image_url: null, featured: 0,
   },
   {
-    id: "crochet-needle", name: "Crochet Needle", category_id: "salon-barber", price_kes: 80,
-    short_description: "For crochet installs, KSh 80.",
-    description: "Crochet needle for crochet braids and curls, KSh 80.",
-    image_url: null, featured: 0,
+    id: "crochet-needle", name: "Crochet Needle", category_id: "salon-barber", price_kes: 50,
+    short_description: "For crochet installs, KSh 50.",
+    description: "Crochet needle for crochet braids and curls, KSh 50.",
+    image_url: P + "b3-crochet-needle.jpg", featured: 0,
   },
   {
     id: "neck-rolls", name: "Barber Neck Rolls", category_id: "salon-barber", price_kes: 100,
@@ -354,7 +390,7 @@ export const STARTER_PRODUCTS: StarterProduct[] = [
     id: "bump-patrol", name: "Bump Patrol Razor Bump Solution", category_id: "mens-care", price_kes: 500,
     short_description: "For smooth, bump-free shaves.",
     description: "Bump Patrol razor bump solution for smooth, bump-free shaves. KSh 500.",
-    image_url: null, featured: 0,
+    image_url: P + "b3-bump-patrol.jpg", featured: 0,
   },
 
   // ── Earrings & accessories ──────────────────────────────────────────────
@@ -387,6 +423,12 @@ export const STARTER_PRODUCTS: StarterProduct[] = [
     short_description: "Bright beads for braids. KSh 2.50 each.",
     description: "Coloured hair beads for braids and kids' styles, KSh 2.50 each.",
     image_url: P + "b2-coloured-hair-beads.jpg", featured: 0,
+  },
+  {
+    id: "wooden-hair-beads", name: "Wooden Hair Beads", category_id: "accessories", price_kes: 10,
+    short_description: "Carved wooden beads for braids and locs. KSh 10 each.",
+    description: "Wooden hair beads for braids and locs, KSh 10 each.",
+    image_url: P + "b3-wooden-hair-beads.jpg", featured: 0,
   },
   {
     id: "head-band", name: "Head Band", category_id: "accessories", price_kes: 100,
