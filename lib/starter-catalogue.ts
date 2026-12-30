@@ -223,12 +223,6 @@ export const STARTER_PRODUCTS: StarterProduct[] = [
     description: "Turmeric ayurvedic soap for an even, bright glow. KSh 150 a bar.",
     image_url: P + "b3-turmeric-ayurvedic-soap-75g.jpg", featured: 0,
   },
-  {
-    id: "turmeric-body-oil", name: "Turmeric Body Oil (200ml)", category_id: "skincare", price_kes: 250,
-    short_description: "Glow-boosting turmeric body oil. KSh 250.",
-    description: "Turmeric body oil, 200ml, for a soft, glowing look. KSh 250.",
-    image_url: P + "16-turmeric-oil.jpg", featured: 0,
-  },
 
   // ── Makeup & lashes ─────────────────────────────────────────────────────
   {
@@ -481,6 +475,9 @@ export const STARTER_PRODUCTS: StarterProduct[] = [
     image_url: P + "b2-kids-temple-curls.jpg", featured: 0,
   },
 ];
+
+/** Products taken off the site on the owner's request. Loading hides them (sets them to draft). */
+export const REMOVED_PRODUCT_IDS = ["turmeric-body-oil"];
 
 export const ABOUT_PAGE_TEXT = `We're Dorcas and Munene, a family-run cosmetics shop in Nakuru, and we opened our doors in 2025.
 

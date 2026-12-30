@@ -1,5 +1,5 @@
 import { getDB } from "./db";
-import { ABOUT_PAGE_TEXT, SHOP_HOURS, SHOP_MAP_URL, STARTER_CATEGORIES, STARTER_PRODUCTS } from "./starter-catalogue";
+import { ABOUT_PAGE_TEXT, REMOVED_PRODUCT_IDS, SHOP_HOURS, SHOP_MAP_URL, STARTER_CATEGORIES, STARTER_PRODUCTS } from "./starter-catalogue";
 
 export interface Category {
   id: string;
@@ -288,6 +288,9 @@ export async function loadStarterCatalogue(): Promise<number> {
            WHERE id=? AND price_kes IS NULL`
         )
         .bind(p.price_kes, p.short_description, p.description, p.short_description, p.id)
+    ),
+    ...REMOVED_PRODUCT_IDS.map((id) =>
+      db.prepare(`UPDATE products SET status='draft', featured=0, updated_at=datetime('now') WHERE id=?`).bind(id)
     ),
     db.prepare(`UPDATE products SET status='draft', featured=0, updated_at=datetime('now') WHERE name LIKE '%[SAMPLE]%'`),
     db
