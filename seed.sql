@@ -8,7 +8,7 @@ UPDATE settings SET
   whatsapp_number    = '254700000000',              -- PLACEHOLDER
   email              = 'hello@darimcosmetics.co.ke', -- PLACEHOLDER
   address             = 'Nakuru, Kenya', -- PLACEHOLDER
-  hours              = 'Mon–Sat 9:00 AM – 7:00 PM, Sun 11:00 AM – 4:00 PM', -- PLACEHOLDER
+  hours              = 'Mon–Sat 9:00 AM – 6:00 PM', -- PLACEHOLDER
   map_url            = 'https://maps.google.com',   -- PLACEHOLDER
   instagram_url      = 'https://instagram.com/darimluxe', -- PLACEHOLDER
   announcement_text  = 'Order via WhatsApp for same-day Nakuru delivery'

@@ -320,7 +320,7 @@ export const STARTER_PRODUCTS: StarterProduct[] = [
   },
 ];
 
-export const ABOUT_PAGE_TEXT = `Darim Luxe Cosmetics is a beauty shop in Nakuru for braids, perfumes, skincare and makeup at prices that make sense.
+export const ABOUT_PAGE_TEXT = `Darim Luxe Cosmetics is a family business and beauty shop in Nakuru for braids, perfumes, skincare and makeup. Our mission is simple: to bring you quality products at the right price.
 
 Our braid wall is stocked with genuine Darling braids, not copies: Makeba, Abuja Long, ombre, curls and crochet styles, plus wool, beads and everything your braider needs. Mums come to us for kids' hair, and salons and barbershops buy their shampoo jerrycans, neck rolls and wool from us too.
 
@@ -328,7 +328,10 @@ We love perfume. Pick a gift set or a bottled eau de parfum, or choose a scent f
 
 For skin and makeup we keep the everyday favourites: aloe vera gel, serums, sunscreen, scrubs, lip glosses and oils, foundation, mascara and lash kits.
 
-Ordering is easy. Tap "Order on WhatsApp" on any product and we'll confirm price, stock and delivery with you. We deliver in Nakuru and the surrounding areas, or you can visit the shop and see everything in person.`;
+Ordering is easy. Tap "Order on WhatsApp" on any product and we'll confirm price, stock and delivery with you. We deliver in Nakuru and the surrounding areas, or you can visit the shop and see everything in person. We're open Monday to Saturday, 9 AM to 6 PM.`;
+
+/** Opening hours confirmed by Nkonge (30 Dec 2026). */
+export const SHOP_HOURS = "Mon–Sat 9:00 AM – 6:00 PM";
 
 /** Google Maps pin for the shop, from the location Nkonge shared. */
 export const SHOP_MAP_URL = "https://www.google.com/maps/search/?api=1&query=-0.2975025,36.0525398";

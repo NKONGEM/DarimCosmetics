@@ -1,5 +1,5 @@
 import { getDB } from "./db";
-import { ABOUT_PAGE_TEXT, SHOP_MAP_URL, STARTER_CATEGORIES, STARTER_PRODUCTS } from "./starter-catalogue";
+import { ABOUT_PAGE_TEXT, SHOP_HOURS, SHOP_MAP_URL, STARTER_CATEGORIES, STARTER_PRODUCTS } from "./starter-catalogue";
 
 export interface Category {
   id: string;
@@ -243,7 +243,7 @@ export async function updateSettings(data: Partial<Settings>): Promise<void> {
  * - categories get their new names and order (new ones are added),
  * - starter products are added only if they don't exist yet (edits are kept),
  * - the [SAMPLE] demo products are hidden (set to draft, not deleted),
- * - the About text and map link are filled in only if they're still placeholders.
+ * - the About text, map link and opening hours are filled in only if they're still placeholders.
  * Returns how many new products were added.
  */
 export async function loadStarterCatalogue(): Promise<number> {
@@ -289,6 +289,9 @@ export async function loadStarterCatalogue(): Promise<number> {
         ABOUT_PAGE_TEXT,
         "Darim Luxe Cosmetics is a Nakuru beauty shop for genuine Darling braids, perfumes, skincare and makeup. Order on WhatsApp."
       ),
+    db
+      .prepare(`UPDATE settings SET hours=? WHERE id=1 AND (hours IS NULL OR hours='' OR hours LIKE '%Sun 11%')`)
+      .bind(SHOP_HOURS),
     db
       .prepare(`UPDATE settings SET map_url=? WHERE id=1 AND (map_url IS NULL OR map_url='' OR map_url='https://maps.google.com')`)
       .bind(SHOP_MAP_URL),
