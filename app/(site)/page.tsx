@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { getShopCategories, getSettings } from "@/lib/data";
 import CategoryCard from "@/components/CategoryCard";
+import JsonLd from "@/components/JsonLd";
+import { storeSchema, websiteSchema } from "@/lib/schema";
 
 export const dynamic = "force-dynamic";
 
@@ -9,6 +11,7 @@ export default async function HomePage() {
 
   return (
     <>
+      <JsonLd data={[websiteSchema(settings), storeSchema(settings)]} />
       <section className="max-w-3xl mx-auto px-6 pt-20 pb-16 md:pt-24 md:pb-16 text-center">
         <h1 className="font-serif text-4xl sm:text-5xl md:text-[56px] leading-[1.05] text-brand-black mb-6">
           Braids, perfumes and beauty, all in one Nakuru shop.

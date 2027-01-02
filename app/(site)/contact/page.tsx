@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { getPage, getSettings } from "@/lib/data";
 import ContactForm from "@/components/ContactForm";
 import { socialLinks } from "@/lib/social";
+import JsonLd from "@/components/JsonLd";
+import { storeSchema } from "@/lib/schema";
 
 export const dynamic = "force-dynamic";
 
@@ -42,6 +44,7 @@ export default async function ContactPage() {
 
   return (
     <>
+      <JsonLd data={storeSchema(settings)} />
       <section className="px-6 py-16 text-center bg-brand-cream">
         <h1 className="text-3xl mb-3">{page?.title ?? "Visit Us or Get in Touch"}</h1>
         <p className="text-brand-black/60 max-w-lg mx-auto">
