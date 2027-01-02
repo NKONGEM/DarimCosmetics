@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { getProduct, getSettings } from "@/lib/data";
+import { getCategory, getProduct, getSettings } from "@/lib/data";
 import { buildWhatsAppOrderLink } from "@/lib/whatsapp";
+import JsonLd from "@/components/JsonLd";
+import { breadcrumbSchema, productSchema } from "@/lib/schema";
 
 export const dynamic = "force-dynamic";
 
@@ -22,11 +24,14 @@ export default async function ProductPage({ params }: Props) {
   const { product: productId } = await params;
   const [product, settings] = await Promise.all([getProduct(productId), getSettings()]);
   if (!product || product.status !== "published") notFound();
+  const category = await getCategory(product.category_id);
 
   const orderLink = buildWhatsAppOrderLink(settings.whatsapp_number, product.name);
 
   return (
     <section className="px-6 py-16">
+      <JsonLd data={productSchema(product, settings)} />
+      {category && <JsonLd data={breadcrumbSchema(category, product)} />}
       <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
         <div className="aspect-square bg-brand-cream-dark rounded flex items-center justify-center text-brand-black/40">
           {product.image_url ? (

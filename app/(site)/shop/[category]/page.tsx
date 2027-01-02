@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getCategory, getProducts } from "@/lib/data";
 import ProductCard from "@/components/ProductCard";
+import JsonLd from "@/components/JsonLd";
+import { breadcrumbSchema } from "@/lib/schema";
 
 export const dynamic = "force-dynamic";
 
@@ -26,6 +28,7 @@ export default async function CategoryPage({ params }: Props) {
 
   return (
     <section className="px-6 py-16">
+      <JsonLd data={breadcrumbSchema(category)} />
       <div className="text-center mb-12">
         <h1 className="text-3xl mb-2">{category.name}</h1>
         {category.description && <p className="text-brand-black/60 max-w-lg mx-auto">{category.description}</p>}
